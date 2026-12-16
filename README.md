@@ -21,19 +21,14 @@ Wallpapers are from Disco Elysium promotional/community artwork sources. Please 
 
 ## Palette
 
-Built from the core Disco Elysium palette (English names for the hex values in `colors.toml`):
+Disco Elysium - Revachol (from the palette you provided, mapped into a full Omarchy theme):
 
-- Void (background): deep dark plum-charcoal
-- Iron (lighter background/surfaces): dark iron gray
-- Ash (muted): ash gray
-- Parchment (foreground): pale parchment
-- Sandstone (light foreground/yellow): warm sandstone
-- Ember (accent/red): ember red
-- Burnt Orange: burnt orange
-- Blood Rust: used as deep accent/brown influence
-- Military Olive (green): military olive
-- Leather (selection/brown): leather brown
-- Supporting readable accents: muted blue-gray, muted sage, dusty mauve, soft cream bright foreground
+- Background: deep charcoal (`#1A191B`)
+- Foreground: warm parchment (`#D0CCC2`) / pale parchment (`#E1D9C9`)
+- Accent/cursor: muted gold (`#C4A35A`)
+- Selection: dark slate (`#3C4344`)
+- ANSI colors: `color0`–`color15` as provided
+- Named UI colors: readable red/green/yellow/blue/magenta/cyan/orange/brown + bright variants derived from the same palette
 
 ## Startup wallpaper intro
 

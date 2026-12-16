@@ -1,39 +1,59 @@
-# Disco Elysium — Omarchy Theme
-# Built from the core palette (Void, Iron, Ash, Parchment, Sandstone, Ember, Burnt Orange, Blood Rust, Military Olive, Leather)
+# Disco Elysium - Revachol
 
 mode = "dark"
 
 # Identity
-accent = "#D85448" # Ember
-selection = "#5A3A1E" # Leather
-muted = "#6A7278" # Ash (lifted for readability)
+accent = "#C4A35A"
+cursor = "#C4A35A"
+selection = "#3C4344"
+selection_background = "#3C4344"
+selection_foreground = "#E1D9C9"
+muted = "#7A7876"
 
 # Backgrounds
-background = "#1A1726" # Void
-dark_background = "#13111D"
-darker_background = "#0E0C15"
-lighter_background = "#474050" # Iron
+background = "#1A191B"
+dark_background = "#141314"
+darker_background = "#0F0E10"
+lighter_background = "#252426"
 
 # Foregrounds
-foreground = "#F2E9B3" # Parchment
-dark_foreground = "#8C8578"
-light_foreground = "#F2C879" # Sandstone
-bright_foreground = "#FFF4CC"
+foreground = "#D0CCC2"
+dark_foreground = "#8A8884"
+light_foreground = "#C8C0A2"
+bright_foreground = "#E1D9C9"
 
 # Named colours
-red = "#D85448" # Ember
-orange = "#EFA646" # Burnt Orange
-yellow = "#F2C879" # Sandstone
-green = "#737241" # Military Olive
-blue = "#7A8A96"
-cyan = "#8FA79F"
-magenta = "#A17C78"
-brown = "#A46C3E" # Leather-toned (readable)
+red = "#B86B58"
+orange = "#CC8A5A"
+yellow = "#C4A35A"
+green = "#668783"
+blue = "#536D7A"
+cyan = "#587F7B"
+magenta = "#806477"
+brown = "#8A6A4E"
 
 # Bright colours
-bright_red = "#E87864"
-bright_yellow = "#F7D98F"
-bright_green = "#94925A"
-bright_cyan = "#A8C0B6"
-bright_blue = "#9AABB8"
-bright_magenta = "#B89490"
+bright_red = "#D07A66"
+bright_yellow = "#D6B86F"
+bright_green = "#829B85"
+bright_cyan = "#80A6A0"
+bright_blue = "#829AA4"
+bright_magenta = "#A58A9C"
+
+# ANSI palette
+color0 = "#1A191B"
+color1 = "#9B4945"
+color2 = "#668783"
+color3 = "#C4A35A"
+color4 = "#536D7A"
+color5 = "#806477"
+color6 = "#587F7B"
+color7 = "#C8C0A2"
+color8 = "#605E5C"
+color9 = "#B86B58"
+color10 = "#829B85"
+color11 = "#D6B86F"
+color12 = "#829AA4"
+color13 = "#A58A9C"
+color14 = "#80A6A0"
+color15 = "#E1D9C9"
