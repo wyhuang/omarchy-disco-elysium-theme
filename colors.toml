@@ -1,58 +1,39 @@
-# Rusted Frontier — Omarchy Theme
-# Dark industrial / wasteland aesthetic
+# Disco Elysium — Omarchy Theme
+# Built from the core palette (Void, Iron, Ash, Parchment, Sandstone, Ember, Burnt Orange, Blood Rust, Military Olive, Leather)
 
 mode = "dark"
 
 # Identity
-accent = "#F1BD22"
-selection = "#51402C"
-muted = "#5B4D59"
+accent = "#D85448" # Ember
+selection = "#5A3A1E" # Leather
+muted = "#6A7278" # Ash (lifted for readability)
 
 # Backgrounds
-background = "#1A1726"
+background = "#1A1726" # Void
 dark_background = "#13111D"
 darker_background = "#0E0C15"
-lighter_background = "#282331"
+lighter_background = "#474050" # Iron
 
 # Foregrounds
-foreground = "#E6DFC9"
+foreground = "#F2E9B3" # Parchment
 dark_foreground = "#8C8578"
-light_foreground = "#F2E9B3"
+light_foreground = "#F2C879" # Sandstone
 bright_foreground = "#FFF4CC"
 
 # Named colours
-red = "#D85448"
-orange = "#EFA646"
-yellow = "#F1BD22"
-green = "#898957"
-blue = "#647487"
-cyan = "#AEB7C4"
-magenta = "#8A7185"
-brown = "#8C542E"
+red = "#D85448" # Ember
+orange = "#EFA646" # Burnt Orange
+yellow = "#F2C879" # Sandstone
+green = "#737241" # Military Olive
+blue = "#7A8A96"
+cyan = "#8FA79F"
+magenta = "#A17C78"
+brown = "#A46C3E" # Leather-toned (readable)
 
 # Bright colours
 bright_red = "#E87864"
-bright_yellow = "#F2C879"
-bright_green = "#A5A36B"
-bright_cyan = "#C6C4A8"
-bright_blue = "#CBD9F2"
-bright_magenta = "#B18A9A"
-
-# ANSI palette
-color0 = "#1A1726"
-color1 = "#D85448"
-color2 = "#898957"
-color3 = "#F1BD22"
-color4 = "#647487"
-color5 = "#8A7185"
-color6 = "#AEB7C4"
-color7 = "#E6DFC9"
-
-color8 = "#474050"
-color9 = "#E87864"
-color10 = "#A5A36B"
-color11 = "#F2C879"
-color12 = "#CBD9F2"
-color13 = "#B18A9A"
-color14 = "#C6C4A8"
-color15 = "#FFF4CC"
+bright_yellow = "#F7D98F"
+bright_green = "#94925A"
+bright_cyan = "#A8C0B6"
+bright_blue = "#9AABB8"
+bright_magenta = "#B89490"

@@ -21,16 +21,19 @@ Wallpapers are from Disco Elysium promotional/community artwork sources. Please 
 
 ## Palette
 
-Rusted Frontier (English names for the hex values in `colors.toml`):
+Built from the core Disco Elysium palette (English names for the hex values in `colors.toml`):
 
-- Backgrounds: deep dark plum-charcoal, near-black plum, almost black, dark plum-gray
-- Text: warm parchment, muted olive-gray, pale buttery cream, soft cream
-- Accent: golden amber
-- Selection: dark brown
-- Muted: dusty plum-gray
-- Core colors: rust red, warm orange, golden amber, muted olive green, muted steel blue, pale blue-gray, dusty mauve, rusty brown
-- Bright colors: soft coral red, light golden tan, light olive, pale sage, pale blue, dusty rose
-- ANSI colors: included (`color0`–`color15`)
+- Void (background): deep dark plum-charcoal
+- Iron (lighter background/surfaces): dark iron gray
+- Ash (muted): ash gray
+- Parchment (foreground): pale parchment
+- Sandstone (light foreground/yellow): warm sandstone
+- Ember (accent/red): ember red
+- Burnt Orange: burnt orange
+- Blood Rust: used as deep accent/brown influence
+- Military Olive (green): military olive
+- Leather (selection/brown): leather brown
+- Supporting readable accents: muted blue-gray, muted sage, dusty mauve, soft cream bright foreground
 
 ## Startup wallpaper intro
 
