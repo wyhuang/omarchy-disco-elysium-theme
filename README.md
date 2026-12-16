@@ -21,14 +21,15 @@ Wallpapers are from Disco Elysium promotional/community artwork sources. Please 
 
 ## Palette
 
-Disco Elysium - Revachol (from the palette you provided, mapped into a full Omarchy theme):
+Disco Elysium - oil-paint muted UI (palette you provided, with ANSI + Hyprland border colors):
 
-- Background: deep charcoal (`#1A191B`)
-- Foreground: warm parchment (`#D0CCC2`) / pale parchment (`#E1D9C9`)
-- Accent/cursor: muted gold (`#C4A35A`)
-- Selection: dark slate (`#3C4344`)
-- ANSI colors: `color0`–`color15` as provided
-- Named UI colors: readable red/green/yellow/blue/magenta/cyan/orange/brown + bright variants derived from the same palette
+- Backgrounds: dark charcoal-green (`#141715` / `#101211` / `#0b0d0c` / `#242b29`)
+- Text: warm parchment (`#cfc9bc` / `#dcd9d0` / `#eceae2`), muted gray `#6e716b`
+- Accent: burnt orange (`#c46d31`)
+- Selection: chalk-white on dark (`#dcd9d0` on `#2e3633`)
+- Core colors: rust red, golden yellow, burnt orange, muted olive green, teal, steel blue, dusty magenta, dark brown
+- Brights + full `color0`–`color15` ANSI palette included
+- Extras: cursor and Hyprland active/inactive border colors
 
 ## Startup wallpaper intro
 
