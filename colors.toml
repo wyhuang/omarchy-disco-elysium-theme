@@ -1,31 +1,38 @@
 mode = "dark"
 
-accent = "#d06a4a"
-selection = "#4a363c"
-muted = "#948b88"
+# Burnt Amber — Omarchy Theme
 
-background = "#2a2728"
-dark_background = "#211e1f"
-darker_background = "#181617"
-lighter_background = "#3a3234"
+# Accent and selection
+accent = "#C47A35"
+selection = "#3A2B1E"
+muted = "#666762"
 
-foreground = "#f2e8d5"
-dark_foreground = "#948b88"
-light_foreground = "#d8ccb8"
-bright_foreground = "#f7f1e3"
+# Backgrounds
+background = "#161614"
+dark_background = "#11110F"
+darker_background = "#0B0B0A"
+lighter_background = "#232421"
 
-red = "#c96b57"
-yellow = "#ecdca8"
-orange = "#d06a4a"
-green = "#8a8f63"
-cyan = "#8fa89f"
-blue = "#8f97a8"
-magenta = "#b07a86"
-brown = "#b07860"
+# Foregrounds
+foreground = "#E5E0D5"
+dark_foreground = "#8F948F"
+light_foreground = "#D4CEC1"
+bright_foreground = "#F4EFE5"
 
-bright_red = "#de7d68"
-bright_yellow = "#f3e6b8"
-bright_green = "#a3a87a"
-bright_cyan = "#a8c0b6"
-bright_blue = "#a8b0c0"
-bright_magenta = "#c28a94"
+# Main colours
+red = "#B85C45"
+orange = "#C47A35"
+yellow = "#D6A45F"
+green = "#87916B"
+cyan = "#78918A"
+blue = "#71818B"
+magenta = "#A17C78"
+brown = "#89501F"
+
+# Bright colours
+bright_red = "#D4775D"
+bright_yellow = "#E5BB7A"
+bright_green = "#A4AC83"
+bright_cyan = "#98B1A9"
+bright_blue = "#899BA5"
+bright_magenta = "#BD9992"

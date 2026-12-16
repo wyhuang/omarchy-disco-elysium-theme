@@ -21,15 +21,15 @@ Wallpapers are from Disco Elysium promotional/community artwork sources. Please 
 
 ## Palette
 
-English names for the hex values in `colors.toml`:
+Burnt Amber (English names for the hex values in `colors.toml`):
 
-- Backgrounds: dark charcoal grey, dark charcoal, near-black charcoal, deep aubergine-charcoal
-- Text: warm ivory, pale warm ivory, warm beige, warm gray
-- Accent: burnt orange-red
-- Selection: deep aubergine
-- Muted: warm gray
-- Core colors: terracotta red, pale buttery yellow, burnt orange-red, muted olive green, muted sage-teal, muted steel blue, dusty mauve, warm brown
-- Bright colors: soft terracotta, light buttery yellow, light olive green, soft seafoam, light steel blue, dusty rose
+- Backgrounds: dark charcoal, near-black charcoal, almost black, dark charcoal gray
+- Text: warm off-white, pale warm gray, light beige, pale ivory
+- Accent: burnt amber/orange
+- Selection: dark brown
+- Muted: olive gray
+- Core colors: brick red, burnt amber, golden tan, muted olive green, muted teal-gray, muted steel blue, dusty mauve, dark brown
+- Bright colors: soft brick red, light golden tan, sage green, soft seafoam, light steel blue, dusty rose
 
 ## Startup wallpaper intro
 
