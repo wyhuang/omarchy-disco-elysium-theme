@@ -23,13 +23,13 @@ Wallpapers are from Disco Elysium promotional/community artwork sources. Please 
 
 English names for the hex values in `colors.toml`:
 
-- Backgrounds: near-black warm brown, dark brown-black, almost black, dark charcoal brown
-- Text: warm light beige, pale beige, warm greige, warm gray
-- Accent: muted gold
-- Selection: dark brown
-- Muted: muted warm gray
-- Core colors: brick red, gold, burnt orange, olive green, muted sea green, steel blue, dusty mauve, tan brown
-- Bright colors: soft red, light gold, sage green, soft seafoam, light steel blue, dusty pink
+- Backgrounds: very dark charcoal/olive, dark charcoal, almost black, dark charcoal gray
+- Text: pale blue-gray, pale gray, muted blue-gray, muted gray
+- Accent: warm orange (menu highlight)
+- Selection: dark charcoal
+- Muted: muted gray
+- Core colors: muted terracotta red, golden tan, warm orange, muted sage green, muted sea green, muted steel blue, dusty mauve, dark tan brown
+- Bright colors: soft terracotta, light goldenrod, light sage green, soft seafoam, light steel blue, dusty pink
 
 ## Startup wallpaper intro
 
