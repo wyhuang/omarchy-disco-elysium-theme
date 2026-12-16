@@ -21,15 +21,14 @@ Wallpapers are from Disco Elysium promotional/community artwork sources. Please 
 
 ## Palette
 
-Disco Elysium - oil-paint muted UI (palette you provided, with ANSI + Hyprland border colors):
+Disco Elysium - melancholic noir (desaturated watercolor washes, high-contrast shadows):
 
-- Backgrounds: dark charcoal-green (`#141715` / `#101211` / `#0b0d0c` / `#242b29`)
-- Text: warm parchment (`#cfc9bc` / `#dcd9d0` / `#eceae2`), muted gray `#6e716b`
-- Accent: burnt orange (`#c46d31`)
-- Selection: chalk-white on dark (`#dcd9d0` on `#2e3633`)
-- Core colors: rust red, golden yellow, burnt orange, muted olive green, teal, steel blue, dusty magenta, dark brown
-- Brights + full `color0`–`color15` ANSI palette included
-- Extras: cursor and Hyprland active/inactive border colors
+- Backgrounds: deep charcoal-brown / near-black shadows (`#191716`, `#141211`, `#0f0e0d`)
+- Text: desaturated parchment (`#d2cbc0`) with warm gray-muted tones
+- Accent: muted red burst (`#c47a63`)
+- Selection: dark warm brown (`#3a3231`)
+- Core colors: muted red, burnt sienna, desaturated ochre, muted olive, watercolor blue-green, muted blue, dusty mauve, warm brown
+- Brights: softened/lifted versions of the same hues for contrast
 
 ## Startup wallpaper intro
 

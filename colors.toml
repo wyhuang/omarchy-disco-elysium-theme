@@ -1,62 +1,38 @@
+# Disco Elysium - melancholic noir (desaturated watercolor washes, high-contrast shadows)
+
 mode = "dark"
 
-# Core UI & Selection (Chalk-white active highlights + burnt orange accent)
-accent = "#c46d31"
-cursor = "#dcd9d0"
-foreground = "#cfc9bc"
-background = "#141715"
-selection = "#2e3633"
-selection_foreground = "#141715"
-selection_background = "#dcd9d0"
-muted = "#6e716b"
+# Identity
+accent = "#c47a63"
+selection = "#3a3231"
+muted = "#7a7572"
 
-# Hyprland Window Borders (Burnt orange active border fading into steel petrol blue)
-hyprland_active_border = "rgba(c46d31ee) rgba(4d727eee) 45deg"
-hyprland_inactive_border = "rgb(28302e)"
-active_border_color = "#c46d31"
-active_tab_background = "#242b29"
+# Backgrounds (high-contrast shadows)
+background = "#191716"
+dark_background = "#141211"
+darker_background = "#0f0e0d"
+lighter_background = "#252221"
 
-# Layered Surfaces (Matches the left/center/right column depth)
-dark_background = "#101211"
-darker_background = "#0b0d0c"
-lighter_background = "#242b29"
+# Foregrounds (desaturated parchment)
+foreground = "#d2cbc0"
+dark_foreground = "#7a7572"
+light_foreground = "#b0a8a0"
+bright_foreground = "#e6dfd4"
 
-# Foreground Hierarchy
-dark_foreground = "#96948c"
-light_foreground = "#dcd9d0"
-bright_foreground = "#eceae2"
+# Named colours (browns, blues, muted reds + occasional bursts)
+red = "#a85d56"
+orange = "#b87a5a"
+yellow = "#c2a06f"
+green = "#6f7f6e"
+cyan = "#6f8a86"
+blue = "#6e7f8e"
+magenta = "#8a6d78"
+brown = "#8a6a56"
 
-# Semantic & Terminal Colors (Balanced with DE's muted oil-paint tones)
-red = "#a84239"
-yellow = "#c79a46"
-orange = "#c46d31"
-green = "#5e7d65"
-cyan = "#56828a"
-blue = "#486b7a"
-magenta = "#7e5a78"
-brown = "#7a4422"
-
-bright_red = "#c95b50"
-bright_yellow = "#dfb462"
-bright_green = "#789c80"
-bright_cyan = "#72a2ab"
-bright_blue = "#648c9c"
-bright_magenta = "#9c7596"
-
-# 16-Color ANSI Palette (For Alacritty / Kitty / Ghostty / Neovim)
-color0 = "#141715"
-color1 = "#a84239"
-color2 = "#5e7d65"
-color3 = "#c79a46"
-color4 = "#486b7a"
-color5 = "#7e5a78"
-color6 = "#56828a"
-color7 = "#cfc9bc"
-color8 = "#4a4e4b"
-color9 = "#c95b50"
-color10 = "#789c80"
-color11 = "#dfb462"
-color12 = "#648c9c"
-color13 = "#9c7596"
-color14 = "#72a2ab"
-color15 = "#eceae2"
+# Bright colours
+bright_red = "#c4736a"
+bright_yellow = "#d8b884"
+bright_green = "#8a9a88"
+bright_cyan = "#8aa6a2"
+bright_blue = "#8a9aac"
+bright_magenta = "#a68692"
