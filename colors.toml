@@ -1,38 +1,58 @@
+# Rusted Frontier — Omarchy Theme
+# Dark industrial / wasteland aesthetic
+
 mode = "dark"
 
-# Burnt Amber — Omarchy Theme
-
-# Accent and selection
-accent = "#C47A35"
-selection = "#3A2B1E"
-muted = "#666762"
+# Identity
+accent = "#F1BD22"
+selection = "#51402C"
+muted = "#5B4D59"
 
 # Backgrounds
-background = "#161614"
-dark_background = "#11110F"
-darker_background = "#0B0B0A"
-lighter_background = "#232421"
+background = "#1A1726"
+dark_background = "#13111D"
+darker_background = "#0E0C15"
+lighter_background = "#282331"
 
 # Foregrounds
-foreground = "#E5E0D5"
-dark_foreground = "#8F948F"
-light_foreground = "#D4CEC1"
-bright_foreground = "#F4EFE5"
+foreground = "#E6DFC9"
+dark_foreground = "#8C8578"
+light_foreground = "#F2E9B3"
+bright_foreground = "#FFF4CC"
 
-# Main colours
-red = "#B85C45"
-orange = "#C47A35"
-yellow = "#D6A45F"
-green = "#87916B"
-cyan = "#78918A"
-blue = "#71818B"
-magenta = "#A17C78"
-brown = "#89501F"
+# Named colours
+red = "#D85448"
+orange = "#EFA646"
+yellow = "#F1BD22"
+green = "#898957"
+blue = "#647487"
+cyan = "#AEB7C4"
+magenta = "#8A7185"
+brown = "#8C542E"
 
 # Bright colours
-bright_red = "#D4775D"
-bright_yellow = "#E5BB7A"
-bright_green = "#A4AC83"
-bright_cyan = "#98B1A9"
-bright_blue = "#899BA5"
-bright_magenta = "#BD9992"
+bright_red = "#E87864"
+bright_yellow = "#F2C879"
+bright_green = "#A5A36B"
+bright_cyan = "#C6C4A8"
+bright_blue = "#CBD9F2"
+bright_magenta = "#B18A9A"
+
+# ANSI palette
+color0 = "#1A1726"
+color1 = "#D85448"
+color2 = "#898957"
+color3 = "#F1BD22"
+color4 = "#647487"
+color5 = "#8A7185"
+color6 = "#AEB7C4"
+color7 = "#E6DFC9"
+
+color8 = "#474050"
+color9 = "#E87864"
+color10 = "#A5A36B"
+color11 = "#F2C879"
+color12 = "#CBD9F2"
+color13 = "#B18A9A"
+color14 = "#C6C4A8"
+color15 = "#FFF4CC"
